@@ -1,0 +1,7 @@
+{
+  "_comment": "本文件为示例。用户明确授权保存常用设置时才写入 config/user_profile.json，不得主动索取与公文无关的信息。",
+  "organization": "XX单位",
+  "doc_prefix": "XX〔2026〕",
+  "region": "",
+  "preferences_note": "以下字段仅在用户明确提供并授权后填写，缺省时生成文档使用醒目占位符。"
+}

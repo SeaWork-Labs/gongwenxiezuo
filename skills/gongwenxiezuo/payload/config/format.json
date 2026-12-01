@@ -1,0 +1,14 @@
+{
+  "output": {
+    "dir": "official-docs/output"
+  },
+  "fonts": {
+    "title": "方正小标宋简体",
+    "heading": "黑体",
+    "body": "仿宋_GB2312"
+  },
+  "ai_hint": "【AI生成提示】内容由AI生成，内容仅供参考。",
+  "redhead": {
+    "separator_color": "C00000"
+  }
+}

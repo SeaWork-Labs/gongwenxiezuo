@@ -1,0 +1,13 @@
+{
+  "_comment": "交付门禁能力开关与阈值。宿主在交付前读取本文件，决定启用哪些检查。",
+  "enabled": true,
+  "allow_ai_hint_in_body": true,
+  "capabilities": {
+    "delivery_cleanliness": { "enabled": true },
+    "repetition_cleanup": { "enabled": true },
+    "over_length": { "enabled": false, "max_chars": 0 },
+    "under_length": { "enabled": false, "min_chars": 0 },
+    "protective_expansion": { "enabled": true }
+  },
+  "block_on": ["delivery_cleanliness"]
+}
